@@ -1,0 +1,1 @@
+Pulse Manager connects to Lime Survey via its Remote Control API.
