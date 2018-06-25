@@ -1,0 +1,1 @@
+This project has some specific AWS requirements, so AWS is required for production deployment.
